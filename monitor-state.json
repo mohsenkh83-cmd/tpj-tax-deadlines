@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_check_utc": "2026-12-04T16:04:02.596202+00:00",
+  "last_check_utc": "2026-12-04T23:09:19.492498+00:00",
   "seen": [
     "inta_press/5463",
     "inta_press/5464",
@@ -11335,6 +11335,21 @@
       "review_id": "004316032a662c0cf901f1a6f8b782ac522b1a030a12aadf55e8f91e9287a60b",
       "status": "pending",
       "discovered_at": "2026-12-04T07:16:26.551583+00:00",
+      "suggestion": {
+        "task": null,
+        "deadline": null
+      }
+    },
+    "331e47edf0a5f277751e0ec1303aeb854478bcb88b1cc175b1acde5c679a66a4": {
+      "source": "اک‌پرس ـ تازه‌های مالیاتی",
+      "id": "accpress:https://www.accpress.com/news/1405/09/%d9%88%d8%b1%d9%88%d8%af-%d8%a8%d9%87-%d8%b4%da%a9%d8%a7%db%8c%d8%aa-%d9%86%d8%a7%d8%b8%d8%b1-%d8%a8%d8%b1-%d8%af%d8%b3%d8%aa%d9%88%d8%b1%d9%85%d9%88%d9%82%d8%aa-%d9%88-%d8%a7%d8%a8%d8%b7%d8%a7%d9%84/",
+      "date": "2026-12-02T21:47:25+00:00",
+      "link": "https://www.accpress.com/news/1405/09/%d9%88%d8%b1%d9%88%d8%af-%d8%a8%d9%87-%d8%b4%da%a9%d8%a7%db%8c%d8%aa-%d9%86%d8%a7%d8%b8%d8%b1-%d8%a8%d8%b1-%d8%af%d8%b3%d8%aa%d9%88%d8%b1%d9%85%d9%88%d9%82%d8%aa-%d9%88-%d8%a7%d8%a8%d8%b7%d8%a7%d9%84/",
+      "text": "ورود به شکایت ناظر بر دستورموقت و ابطال بخش هایی از دستورالعمل دادرسی مالیاتی مصوب سال ۱۴۰۵ — صدور دستور موقت دیوان عدالت اداری ناظر بر ۲ بخش دستورالعمل جدید دادرسی مالیاتی ،،، بند ۶ از ماده ۳۴ و ماده ۳۷ موقوف الاجرا و از درجه اعتبار ساقط شد. شاکی: بانوان مریم نیکخواه ، بهاره نیکخواه و آرش موسی زاده حقیقی طرف شکایت : وزارت اقتصاد و دارایی _ سازمان امورمالیاتی کشور موضوع […]",
+      "auto_apply": false,
+      "review_id": "331e47edf0a5f277751e0ec1303aeb854478bcb88b1cc175b1acde5c679a66a4",
+      "status": "pending",
+      "discovered_at": "2026-12-04T23:09:19.492498+00:00",
       "suggestion": {
         "task": null,
         "deadline": null
