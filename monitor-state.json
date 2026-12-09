@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_check_utc": "2026-12-08T20:56:17.991441+00:00",
+  "last_check_utc": "2026-12-09T05:32:26.050633+00:00",
   "seen": [
     "inta_press/5463",
     "inta_press/5464",
@@ -11845,6 +11845,21 @@
       "review_id": "086d8a8de50c9f716cbb1a411bddd49bb429adf7a907b3bbd5f8d1d4f341844b",
       "status": "pending",
       "discovered_at": "2026-12-08T20:56:17.991441+00:00",
+      "suggestion": {
+        "task": null,
+        "deadline": null
+      }
+    },
+    "ff09ae58e0362da88ca300f934a9102cce3fb026ad20d756f64566b03cce03ac": {
+      "source": "سازمان تأمین اجتماعی",
+      "id": "tamin_media/3960",
+      "date": "2026-12-09T04:29:04+00:00",
+      "link": "https://t.me/tamin_media/3960",
+      "text": "🗓️ امروز با تأمین اجتماعی ‌ 🔷 دستمزد مقطوع روزانه مبنای کسر حق‌بیمه مشاغل صنفی برای شش‌ماهه دوم سال ۱۴۰۵ با افزایش ۱۰ درصدی، از ابتدای مهرماه اعمال شده است. کارفرمایان مشاغل مشمول دستمزد مقطوع موظف‌اند حق‌بیمه کارکنان خود را بر اساس دستمزد مقطوع اعلام‌شده محاسبه و پرداخت کنند. 🌐 روز جهانی مبارزه با فساد 🔹 کانال‌ رسمی تأمین اجتماعی: @Tamin_Media",
+      "auto_apply": true,
+      "review_id": "ff09ae58e0362da88ca300f934a9102cce3fb026ad20d756f64566b03cce03ac",
+      "status": "pending",
+      "discovered_at": "2026-12-09T05:32:26.050633+00:00",
       "suggestion": {
         "task": null,
         "deadline": null
