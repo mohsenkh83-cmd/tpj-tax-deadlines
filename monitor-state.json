@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_check_utc": "2026-12-13T14:57:43.221622+00:00",
+  "last_check_utc": "2026-12-14T05:34:20.968150+00:00",
   "seen": [
     "inta_press/5463",
     "inta_press/5464",
@@ -12475,6 +12475,21 @@
       "review_id": "4fb655cc38a032b8fc0da9ebd8f6ca81d8c201800db98bee03a21753b5db8ebd",
       "status": "pending",
       "discovered_at": "2026-12-13T14:57:43.221622+00:00",
+      "suggestion": {
+        "task": null,
+        "deadline": null
+      }
+    },
+    "b127cf7cbcc92dc4a84bf998a1d99a9a5ef3022a75c0abfd2bbe7759580cbc92": {
+      "source": "سازمان تأمین اجتماعی",
+      "id": "tamin_media/4020",
+      "date": "2026-12-14T04:17:35+00:00",
+      "link": "https://t.me/tamin_media/4020",
+      "text": "🗓️ امروز با تأمین اجتماعی ‌ 🔷 با مصوبه جدید هیأت امنای سازمان تأمین اجتماعی، امکان پوشش بیمه‌ای کارگران ساختمانی جدید و افزایش شمار بیمه‌شدگان این گروه فراهم شد. همچنین کارگران ساختمانی می‌توانند با انتخاب سطوح مختلف دستمزد مقطوع، از مزایای بیمه‌ای بالاتر، مستمری بیشتر در دوران بازنشستگی و حمایت‌های کوتاه‌مدت و حوادث ناشی از کار بهره‌مند شوند. 🔹 کانال‌ رسمی تأمین اجتماعی: @Tamin_Media",
+      "auto_apply": true,
+      "review_id": "b127cf7cbcc92dc4a84bf998a1d99a9a5ef3022a75c0abfd2bbe7759580cbc92",
+      "status": "pending",
+      "discovered_at": "2026-12-14T05:34:20.968150+00:00",
       "suggestion": {
         "task": null,
         "deadline": null
