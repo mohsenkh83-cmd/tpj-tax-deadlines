@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_check_utc": "2026-12-17T00:33:49.177091+00:00",
+  "last_check_utc": "2026-12-17T06:30:45.414268+00:00",
   "seen": [
     "inta_press/5463",
     "inta_press/5464",
@@ -12940,6 +12940,21 @@
       "review_id": "639966d4899a4f6c29ba189199f9eaeb11b607b574e200ee117d6a8b49df9338",
       "status": "pending",
       "discovered_at": "2026-12-16T18:26:24.823180+00:00",
+      "suggestion": {
+        "task": null,
+        "deadline": null
+      }
+    },
+    "cd8ed6277bc76e60f9afbe9eb11db5164b2bbdf2f19d534d0dfad9bb8ae3e4f1": {
+      "source": "سازمان تأمین اجتماعی",
+      "id": "tamin_media/4040",
+      "date": "2026-12-17T03:49:41+00:00",
+      "link": "https://t.me/tamin_media/4040",
+      "text": "🗓️ امروز با تأمین اجتماعی ‌ 🔷 سامانه خدمات غیرحضوری سازمان es.tamin.ir در هر ساعت از شبانه‌روز فعال و برقرار است و کارفرمایان محترم می‌توانند بدون نیاز به مراجعه به شعبه یا کارگزاری در محل کار یا منزل، نسبت به ارسال لیست و پرداخت حق‌بیمه کارکنان اقدام کنند. ‌ 🚕 روز حمل و نقل و رانندگان 🔹 کانال‌ رسمی تأمین اجتماعی: @Tamin_Media",
+      "auto_apply": true,
+      "review_id": "cd8ed6277bc76e60f9afbe9eb11db5164b2bbdf2f19d534d0dfad9bb8ae3e4f1",
+      "status": "pending",
+      "discovered_at": "2026-12-17T06:30:45.414268+00:00",
       "suggestion": {
         "task": null,
         "deadline": null
