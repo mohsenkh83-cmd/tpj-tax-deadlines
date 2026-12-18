@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_check_utc": "2026-12-18T01:42:43.356984+00:00",
+  "last_check_utc": "2026-12-18T07:19:41.770768+00:00",
   "seen": [
     "inta_press/5463",
     "inta_press/5464",
@@ -13030,6 +13030,21 @@
       "review_id": "88f9f9fcc4b77f10a2a9305c900ab305e3b1850f27dfce9db0bd108bbf6b760b",
       "status": "pending",
       "discovered_at": "2026-12-17T18:41:06.205150+00:00",
+      "suggestion": {
+        "task": null,
+        "deadline": null
+      }
+    },
+    "bd3ec25ee37373c38204cd1d3fb35a6370b86acd82e65a4e00ea5139267e66e5": {
+      "source": "سازمان تأمین اجتماعی",
+      "id": "tamin_media/4044",
+      "date": "2026-12-18T04:35:57+00:00",
+      "link": "https://t.me/tamin_media/4044",
+      "text": "🗓️ امروز با تأمین اجتماعی ‌ 🔷 کارفرمایان محترم چنانچه تاکنون موفق به انجام تعهد قانونی خود نشده‌اید، به منظور پیشگیری از ترافیک در آخرین روز ماه در سامانه خدمات غیرحضوری es.tamim.ir لطفاً در اسرع وقت نسبت به ارسال لیست و پرداخت حق‌بیمه کارکنان اقدام کنید . 🔹 کانال‌ رسمی تأمین اجتماعی: @Tamin_Media",
+      "auto_apply": true,
+      "review_id": "bd3ec25ee37373c38204cd1d3fb35a6370b86acd82e65a4e00ea5139267e66e5",
+      "status": "pending",
+      "discovered_at": "2026-12-18T07:19:41.770768+00:00",
       "suggestion": {
         "task": null,
         "deadline": null
