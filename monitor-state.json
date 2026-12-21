@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_check_utc": "2026-12-21T01:21:13.810912+00:00",
+  "last_check_utc": "2026-12-21T07:24:46.673165+00:00",
   "seen": [
     "inta_press/5463",
     "inta_press/5464",
@@ -13255,6 +13255,36 @@
       "review_id": "6e6b7d52c7eef51edad049e05330f4ce807ace3d27f22ebfdfbae2df4a08e56c",
       "status": "pending",
       "discovered_at": "2026-12-20T22:15:43.955455+00:00",
+      "suggestion": {
+        "task": null,
+        "deadline": null
+      }
+    },
+    "b65b1d8a80dd93277b9391c629177b7649fdd2ce15d0778da4de5f207f658c2e": {
+      "source": "سازمان تأمین اجتماعی",
+      "id": "tamin_media/4056",
+      "date": "2026-12-21T04:12:38+00:00",
+      "link": "https://t.me/tamin_media/4056",
+      "text": "🗓️ امروز با تأمین اجتماعی ‌ 🔷 کارفرمایان محترم؛ با توجه به اینکه امروز، پایان مهلت قانونی پرداخت حق‌بیمه است، چنانچه تاکنون نسبت به ارسال لیست و پرداخت حق‌بیمه آبان ماه کارکنان اقدام نکرده‌اید، فقط تا ساعت ۲۴ امشب فرصت دارید.‌ 🍉 شب یلدا 👨‍👩‍👧‍👦 روز ترویج فرهنگ میهمانی و پیوند با خویشان 🔹 کانال‌ رسمی تأمین اجتماعی: @Tamin_Media",
+      "auto_apply": true,
+      "review_id": "b65b1d8a80dd93277b9391c629177b7649fdd2ce15d0778da4de5f207f658c2e",
+      "status": "pending",
+      "discovered_at": "2026-12-21T07:24:46.673165+00:00",
+      "suggestion": {
+        "task": null,
+        "deadline": null
+      }
+    },
+    "b8536bb0e38f1cfecc4ca4264600d2680eacb6a63b2e0e5e54ea585827e079c7": {
+      "source": "سازمان تأمین اجتماعی",
+      "id": "tamin_media/4057",
+      "date": "2026-12-21T05:02:04+00:00",
+      "link": "https://t.me/tamin_media/4057",
+      "text": "🍉 در شب یلدا کنار تو هستم... با آرزوی لحظاتی سرشار از شادی و سلامتی در کانون گرم خانواده برای کلیه بیمه‌شدگان، کارفرمایان، بازنشستگان، مستمری‌بگیران و همکاران سازمان تأمین اجتماعی در سراسر کشور. #کنارتوهستم ‌ 🔹 کانال رسمی تأمین اجتماعی: @Tamin_Media",
+      "auto_apply": true,
+      "review_id": "b8536bb0e38f1cfecc4ca4264600d2680eacb6a63b2e0e5e54ea585827e079c7",
+      "status": "pending",
+      "discovered_at": "2026-12-21T07:24:46.673165+00:00",
       "suggestion": {
         "task": null,
         "deadline": null
