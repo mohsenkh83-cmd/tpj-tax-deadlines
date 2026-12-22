@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_check_utc": "2026-12-22T11:50:35.846548+00:00",
+  "last_check_utc": "2026-12-22T18:21:00.614483+00:00",
   "seen": [
     "inta_press/5463",
     "inta_press/5464",
@@ -13405,6 +13405,36 @@
       "review_id": "54e3957ef236febf5dc463b7b4a1ee5ee637bba2912a29b4208c0f40513e5727",
       "status": "pending",
       "discovered_at": "2026-12-22T04:21:41.318039+00:00",
+      "suggestion": {
+        "task": null,
+        "deadline": null
+      }
+    },
+    "b0124555f4a6c231663f39e6f065efbc86b6aa74052d7a680a1e9e5ebafddff2": {
+      "source": "سازمان امور مالیاتی کشور",
+      "id": "inta_press/6217",
+      "date": "2026-12-22T17:25:42+00:00",
+      "link": "https://t.me/inta_press/6217",
+      "text": "💠 قلم از وصف جوانمردی اش عاجز است و زبان قاصر. میلادش اما بهانه ای است برای شادی دل مردمانی که «یا علی» رمزِ همت بلند و ایمان استوارشان است. 💠 سالروز میلاد مولای متقیان، این بزرگمرد تاریخ، حضرت امام علی (علیه السلام) و روز پدر گرامی باد. دفتر روابط عمومی و فرهنگ‌ سازی مالیاتی",
+      "auto_apply": true,
+      "review_id": "b0124555f4a6c231663f39e6f065efbc86b6aa74052d7a680a1e9e5ebafddff2",
+      "status": "pending",
+      "discovered_at": "2026-12-22T18:21:00.614483+00:00",
+      "suggestion": {
+        "task": null,
+        "deadline": null
+      }
+    },
+    "ae2b16269b8b5d6ce4d1e5d402a7e630b9b1c6539586cd4190bb230f98d8e2ab": {
+      "source": "سازمان تأمین اجتماعی",
+      "id": "tamin_media/4070",
+      "date": "2026-12-22T13:47:55+00:00",
+      "link": "https://t.me/tamin_media/4070",
+      "text": "🕋 ولادت حضرت علی (ع) و روز مرد گرامیداشت مقام پدر بر کارفرمایان، بازنشستگان و بیمه‌شدگان تحت‌پوشش و همکاران سازمان تأمین اجتماعی گرامی‌ باد. 🔹 کانال رسمی تأمین اجتماعی: @Tamin_Media",
+      "auto_apply": true,
+      "review_id": "ae2b16269b8b5d6ce4d1e5d402a7e630b9b1c6539586cd4190bb230f98d8e2ab",
+      "status": "pending",
+      "discovered_at": "2026-12-22T18:21:00.614483+00:00",
       "suggestion": {
         "task": null,
         "deadline": null
