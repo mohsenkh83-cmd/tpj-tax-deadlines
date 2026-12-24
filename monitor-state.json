@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_check_utc": "2026-12-24T02:44:50.757839+00:00",
+  "last_check_utc": "2026-12-24T09:29:58.479791+00:00",
   "seen": [
     "inta_press/5463",
     "inta_press/5464",
@@ -13525,6 +13525,21 @@
       "review_id": "09e8d030093df12261f56a9fab34b96164f972a0d8f5c3bfc27f64bb4f5b0e2c",
       "status": "pending",
       "discovered_at": "2026-12-23T22:17:11.038494+00:00",
+      "suggestion": {
+        "task": null,
+        "deadline": null
+      }
+    },
+    "fae2a81c22b83f44d6bc4bc9f503921791d9741cdf65ed12dd9dfe4e76ecbd4a": {
+      "source": "سازمان تأمین اجتماعی",
+      "id": "tamin_media/4078",
+      "date": "2026-12-24T04:34:34+00:00",
+      "link": "https://t.me/tamin_media/4078",
+      "text": "🗓️ امروز با تأمین اجتماعی ‌ 🔷 سازمان تأمین اجتماعی با ارسال ماهانه بیش از ۱۰ میلیون پیامک، اطلاعات مربوط به میزان کارکرد، دستمزد و نوع شغل بیمه‌شدگان را به اطلاع‌ آنان می‌رساند تا هر فرد بتواند از وضعیت سوابق بیمه‌ای خود آگاه باشد و در صورت مشاهده مغایرت، برای پیگیری و اصلاح آن اقدام کند. 🟨 روز ثبت احوال 🔹 کانال‌ رسمی تأمین اجتماعی: @Tamin_Media",
+      "auto_apply": true,
+      "review_id": "fae2a81c22b83f44d6bc4bc9f503921791d9741cdf65ed12dd9dfe4e76ecbd4a",
+      "status": "pending",
+      "discovered_at": "2026-12-24T09:29:58.479791+00:00",
       "suggestion": {
         "task": null,
         "deadline": null
