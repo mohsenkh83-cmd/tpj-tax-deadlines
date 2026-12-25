@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_check_utc": "2026-12-25T16:27:44.995145+00:00",
+  "last_check_utc": "2026-12-25T21:30:47.697399+00:00",
   "seen": [
     "inta_press/5463",
     "inta_press/5464",
@@ -13570,6 +13570,21 @@
       "review_id": "9f5b21848c9babb2808a1505267cb6fa9cd9d9e9986ae5d6950a7736742eaae7",
       "status": "pending",
       "discovered_at": "2026-12-25T16:27:44.995145+00:00",
+      "suggestion": {
+        "task": null,
+        "deadline": null
+      }
+    },
+    "5c394a52c9fc73399d27c82dcd3ce317fb747bc2872347d169597dff79a237b5": {
+      "source": "اک‌پرس ـ تازه‌های مالیاتی",
+      "id": "accpress:https://www.accpress.com/news/1405/10/%d8%a7%d8%b8%d9%87%d8%a7%d8%b1-%d9%86%d8%b8%d8%b1-%d8%af%d9%81%d8%aa%d8%b1-%d9%81%d9%86%db%8c-%d9%85%d8%a7%d9%84%db%8c%d8%a7%d8%aa%db%8c-%d8%af%d8%b1-%d8%ae%d8%b5%d9%88%d8%b5-%d8%aa%d8%a8%d8%aa-%d9%85/",
+      "date": "2026-12-25T19:56:30+00:00",
+      "link": "https://www.accpress.com/news/1405/10/%d8%a7%d8%b8%d9%87%d8%a7%d8%b1-%d9%86%d8%b8%d8%b1-%d8%af%d9%81%d8%aa%d8%b1-%d9%81%d9%86%db%8c-%d9%85%d8%a7%d9%84%db%8c%d8%a7%d8%aa%db%8c-%d8%af%d8%b1-%d8%ae%d8%b5%d9%88%d8%b5-%d8%aa%d8%a8%d8%aa-%d9%85/",
+      "text": "اظهار نظر دفتر فنی مالیاتی در خصوص تبت معاملات شهرداری ها و سایر دستگاههای اجرایی در سامانه مودیان — اظهار نظر دفتر فنی مالیاتی در خصوص تبت معاملات شهرداری ها و سایر دستگاههای اجرایی در سامانه مودیان منتشرشد.",
+      "auto_apply": false,
+      "review_id": "5c394a52c9fc73399d27c82dcd3ce317fb747bc2872347d169597dff79a237b5",
+      "status": "pending",
+      "discovered_at": "2026-12-25T21:30:47.697399+00:00",
       "suggestion": {
         "task": null,
         "deadline": null
