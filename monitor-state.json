@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_check_utc": "2026-12-25T08:53:19.887307+00:00",
+  "last_check_utc": "2026-12-25T16:27:44.995145+00:00",
   "seen": [
     "inta_press/5463",
     "inta_press/5464",
@@ -13540,6 +13540,36 @@
       "review_id": "fae2a81c22b83f44d6bc4bc9f503921791d9741cdf65ed12dd9dfe4e76ecbd4a",
       "status": "pending",
       "discovered_at": "2026-12-24T09:29:58.479791+00:00",
+      "suggestion": {
+        "task": null,
+        "deadline": null
+      }
+    },
+    "d8400e19ab1be978c92222ebe1ad8bb106f494dd753eac663a07d2c5485ad734": {
+      "source": "اک‌پرس ـ تازه‌های مالیاتی",
+      "id": "accpress:https://www.accpress.com/news/1405/10/%d8%af%d8%b3%d8%aa%d8%b1%d8%b3%db%8c%d9%87%d8%a7%db%8c-%d8%a7%d8%b9%d8%b6%d8%a7%db%8c-%d9%86%d9%85%d8%a7%d9%8a%d9%86%d8%af%da%af%d8%a7%d9%86-%d9%87%db%8c%d8%a7%d8%aa-%d9%87%d8%a7%db%8c-%d8%ad/",
+      "date": "2026-12-25T15:22:38+00:00",
+      "link": "https://www.accpress.com/news/1405/10/%d8%af%d8%b3%d8%aa%d8%b1%d8%b3%db%8c%d9%87%d8%a7%db%8c-%d8%a7%d8%b9%d8%b6%d8%a7%db%8c-%d9%86%d9%85%d8%a7%d9%8a%d9%86%d8%af%da%af%d8%a7%d9%86-%d9%87%db%8c%d8%a7%d8%aa-%d9%87%d8%a7%db%8c-%d8%ad/",
+      "text": "دسترسی‌های اعضای نمايندگان هیات های حل اختلاف مالیاتی به سامانه های مختلف — دسترسی‌های ۲۲ گانه اعضای نمايندگان سازمان در هیات های حل اختلاف مالیاتی و مجریان قرارهای کارشناسی به سامانه های مختلف اطلاعات اقتصادی مودیان جهت تسریع در صدور رای و جلوگیری از اطاله دادرسی اعطا شد.",
+      "auto_apply": false,
+      "review_id": "d8400e19ab1be978c92222ebe1ad8bb106f494dd753eac663a07d2c5485ad734",
+      "status": "pending",
+      "discovered_at": "2026-12-25T16:27:44.995145+00:00",
+      "suggestion": {
+        "task": null,
+        "deadline": null
+      }
+    },
+    "9f5b21848c9babb2808a1505267cb6fa9cd9d9e9986ae5d6950a7736742eaae7": {
+      "source": "اک‌پرس ـ تازه‌های مالیاتی",
+      "id": "accpress:https://www.accpress.com/news/1405/10/%d8%b1%d8%af-%d8%b4%da%a9%d8%a7%db%8c%d8%aa-%d8%b9%d9%84%db%8c%d9%87-%d8%a7%d9%84%d8%b2%d8%a7%d9%85-%d8%af%d9%81%d8%a7%d8%aa%d8%b1-%d8%a7%d8%b3%d9%86%d8%a7%d8%af-%d8%b1%d8%b3%d9%85%db%8c-%d8%a8%d9%87/",
+      "date": "2026-12-25T14:26:40+00:00",
+      "link": "https://www.accpress.com/news/1405/10/%d8%b1%d8%af-%d8%b4%da%a9%d8%a7%db%8c%d8%aa-%d8%b9%d9%84%db%8c%d9%87-%d8%a7%d9%84%d8%b2%d8%a7%d9%85-%d8%af%d9%81%d8%a7%d8%aa%d8%b1-%d8%a7%d8%b3%d9%86%d8%a7%d8%af-%d8%b1%d8%b3%d9%85%db%8c-%d8%a8%d9%87/",
+      "text": "رد شکایت علیه الزام دفاتر اسناد رسمی به استعلام مجدد مالیاتی در برخی معاملات ملکی — هیأت عمومی دیوان عدالت اداری با صدور دادنامه شماره ۱۴۰۵۳۱۳۹۰۰۰۱۹۹۵۹۴۳ مورخ ۱۴۰۵/۸/۵، شکایت علیه الزام دفاتر اسناد رسمی به استعلام مجدد مالیاتی در برخی معاملات ملکی را رد کرد. بر اساس این رأی، اگر هنگام صدور سند اصلاحی، مشخصات مؤثر بر ارزش معاملاتی ملک مانند مساحت، کاربری یا نوع مصالح تغییر کند، سردفتر موظف است […]",
+      "auto_apply": false,
+      "review_id": "9f5b21848c9babb2808a1505267cb6fa9cd9d9e9986ae5d6950a7736742eaae7",
+      "status": "pending",
+      "discovered_at": "2026-12-25T16:27:44.995145+00:00",
       "suggestion": {
         "task": null,
         "deadline": null
