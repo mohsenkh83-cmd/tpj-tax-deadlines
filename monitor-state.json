@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_check_utc": "2026-12-27T01:59:02.693919+00:00",
+  "last_check_utc": "2026-12-27T08:39:31.924809+00:00",
   "seen": [
     "inta_press/5463",
     "inta_press/5464",
@@ -13660,6 +13660,21 @@
       "review_id": "caa22b1b86dea9b673fb363adc96fe01fc5f77e09b19344ef7d7717fd67e4b37",
       "status": "pending",
       "discovered_at": "2026-12-26T14:28:50.522364+00:00",
+      "suggestion": {
+        "task": null,
+        "deadline": null
+      }
+    },
+    "c71db24569f2c3f5f9356ee19cf69aba041a7c74af58c94f60b989713fcfe7c5": {
+      "source": "سازمان تأمین اجتماعی",
+      "id": "tamin_media/4091",
+      "date": "2026-12-27T04:01:55+00:00",
+      "link": "https://t.me/tamin_media/4091",
+      "text": "🗓️ امروز با تأمین اجتماعی ‌ 🔷 در شش‌ماهه نخست سال ۱۴۰۵، بیش از ۱۰۶ هزار مراجعه برای انجام خدمات تصویربرداری MRI در مراکز درمانی ملکی تأمین اجتماعی به ثبت رسیده است؛ این خدمت در راستای ارائه خدمات تشخیصی و تسهیل دسترسی بیمه‌شدگان به خدمات درمانی انجام می‌شود. 🔹 کانال‌ رسمی تأمین اجتماعی: @Tamin_Media",
+      "auto_apply": true,
+      "review_id": "c71db24569f2c3f5f9356ee19cf69aba041a7c74af58c94f60b989713fcfe7c5",
+      "status": "pending",
+      "discovered_at": "2026-12-27T08:39:31.924809+00:00",
       "suggestion": {
         "task": null,
         "deadline": null
