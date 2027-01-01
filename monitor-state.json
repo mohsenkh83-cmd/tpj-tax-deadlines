@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_check_utc": "2027-01-01T00:17:00.676640+00:00",
+  "last_check_utc": "2027-01-01T07:13:52.847383+00:00",
   "seen": [
     "inta_press/5463",
     "inta_press/5464",
@@ -14110,6 +14110,21 @@
       "review_id": "9a9cb5f6561e59ab76c559d89fdeb90e4b69f8c124f8be0097f448281f9c11e7",
       "status": "pending",
       "discovered_at": "2026-12-31T18:57:54.188036+00:00",
+      "suggestion": {
+        "task": null,
+        "deadline": null
+      }
+    },
+    "09e1baf766fb7f78bcd07c3c2bcba9ce0428b0735365fce3c23cac2f01b8ba12": {
+      "source": "سازمان تأمین اجتماعی",
+      "id": "tamin_media/4148",
+      "date": "2027-01-01T05:04:11+00:00",
+      "link": "https://t.me/tamin_media/4148",
+      "text": "🎉 آغاز سال 2027 میلادی را به همه هموطنان مسیحی، به‌ویژه کارفرمایان، بیمه‌شدگان، بازنشستگان تحت پوشش و همکاران مسیحی شاغل در سازمان تأمین‌ اجتماعی تبریک می‌گوییم. 🔹 کانال‌ رسمی تأمین اجتماعی: @Tamin_Media",
+      "auto_apply": true,
+      "review_id": "09e1baf766fb7f78bcd07c3c2bcba9ce0428b0735365fce3c23cac2f01b8ba12",
+      "status": "pending",
+      "discovered_at": "2027-01-01T07:13:52.847383+00:00",
       "suggestion": {
         "task": null,
         "deadline": null
