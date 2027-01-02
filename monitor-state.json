@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_check_utc": "2027-01-01T22:06:57.354585+00:00",
+  "last_check_utc": "2027-01-02T02:39:44.934764+00:00",
   "seen": [
     "inta_press/5463",
     "inta_press/5464",
@@ -14144,8 +14144,25 @@
         "task": null,
         "deadline": null
       }
+    },
+    "588a1a500ec620463bb75f22229fe9d922e62cfe2580853e4de0354a8340c08e": {
+      "source": "سازمان تأمین اجتماعی",
+      "id": "tamin_media/4150",
+      "date": "2027-01-02T01:00:15+00:00",
+      "link": "https://t.me/tamin_media/4150",
+      "text": "📣 قابل توجه بیمه‌شدگان، کارفرمایان، مستمری‌بگیران و بازنشستگان گرامی در سراسر کشور: 📱 برای دریافت اخبار و اطلاعیه‌های سازمان تامین اجتماعی مانند نحوه ارائه خدمات بیمه‌ای، برنامه حضور پزشکان، جزئیات فعالیت مراکز درمانی و... کانال‌‌های رسمی اداره کل و مدیریت‌ درمان سازمان تامین اجتماعی در استان‌ خود را از نشانی زیر دنبال کنید: آذربایجان شرقی اداره کل: eitaa.com/tamin_azarbaijansharghi مدیریت درمان: eitaa.com/tamin_dazarbaijansharghi آذربایجان غربی ble.ir/tamin_azarbaijangharbi ble.ir/tamin_dazarbaijangharbi اردبیل eitaa.com/tamin_ardabil eitaa.com/tamin_dardabil اصفهان eitaa.com/tamin_isfahan eitaa.com/tamin_disfahan eitaa.com/tamin_dkashan البرز eitaa.com/tamin_alborz eitaa.com/tamin_dalborz ایلام eitaa.com/tamin_ilam eitaa.com/taminm بوشهر ble.ir/tamin_bushehr splus.ir/tamin_dbushehr تهران eitaa.com/tamin_gharbtehran eitaa.com/tamin_sharghtehran eitaa.com/tamin_shtehran eitaa.com/tamin_dtehran چهارمحال و بختیاری eitaa.com/tamin_chb eitaa.com/tamin_dcheharmahal خراسان جنوبی eitaa.com/tamin_skh eitaa.com/tamin_dkhorasanj خراسان رضوی eitaa.com/tamin_khrazavi eitaa.com/tamin_dkhorasanr خراسان شمالی eitaa.com/tamin_nkh eitaa.com/tamin_dnkhshomali خوزستان eitaa.com/tamin_khozestan eitaa.com/tamin_dkhozestan زنجان eitaa.com/tamin_zanjan eitaa.com/tamin_dzanjan سمنان eitaa.com/tamin_semnan eitaa.com/tamin_dsemnan سیستان و بلوچستان eitaa.com/tamin_sb splus.ir/tamin_dsb فارس eitaa.com/tamin_fars eitaa.com/Tamin_d_fars قزوین eitaa.com/tamin_qazvin ble.ir/tamin_dqazvin قم eitaa.com/tamin_qom1 eitaa.com/tamin_dqom کردستان eitaa.com/tamin_kurdistan ble.ir/tamin_dkordestan کرمان eitaa.com/kerman_tamin eitaa.com/tamin_dkerman کرمانشاه eitaa.com/tamin_kermanshah eitaa.com/tamin_dkermanshah کهگیلویه و بویراحمد eitaa.com/tamin_kb eitaa.com/tamin_dkb1 گلستان eitaa.com/tamin_golestan eitaa.com/tamin_dgolestan گیلان eitaa.com/tamin_gilan eitaa.com/tamin_dgilan لرستان eitaa.com/tamin_lorestan ble.ir/tamin_dlorestan مازندران eitaa.com/tamin_mazandaran eitaa.com/tamin_dmazandaran مرکزی eitaa.com/tamin_markazi eitaa.com/tamin_dmarkazi هرمزگان eitaa.com/tamin_hormozgan eitaa.com/tamin_dhormozgan همدان eitaa.com/tamin_hamedan eitaa.com/tamin_dhamedan یزد eitaa.com/tamin_yazd eitaa.com/tamin_dyazd #کنارتوهستم 🔹 کانال‌ رسمی تأمین‌ اجتماعی: @Tamin_Media",
+      "auto_apply": true,
+      "review_id": "588a1a500ec620463bb75f22229fe9d922e62cfe2580853e4de0354a8340c08e",
+      "status": "pending",
+      "discovered_at": "2027-01-02T02:39:44.934764+00:00",
+      "suggestion": {
+        "task": null,
+        "deadline": null
+      }
     }
   },
   "review_version": 1,
-  "failed_sources": []
+  "failed_sources": [
+    "اک‌پرس ـ تازه‌های مالیاتی"
+  ]
 }
